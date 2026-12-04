@@ -141,22 +141,23 @@ The threshold control opens at 0.50 and includes access to the selected 0.29 thr
 
 ## 7. Team contributions
 
-The role descriptions below follow the final project task allocation; the completed work is described against the files and outputs included in this package.
+The names and roles below follow the final project role sheet. The folder locations identify each member’s original contribution. The reproducible `Dashboard setup BI/` package also contains copies of team files needed to run the integrated dashboard; those copies do not change who created the original work.
 
-### Khayala — Machine Learning Engineer
+### Choi Matia (최마티아) — Data Engineer
 
-Khayala developed the baseline and TF-IDF + Logistic Regression sentiment model, trained and compared configurations, selected settings and a decision threshold using validation data, and documented the model architecture and training procedure. The package includes `src/train_team_model.py`, `models/team_model.joblib`, `models/model_settings.json`, and the model comparison, validation search, confusion matrix, and test prediction files in `results/`. The final model uses the Data Engineer's prepared split files. Its held-out test results are reported in Section 4.
+Choi Matia examined and cleaned the customer review data, handled missing values and duplicates, performed exploratory analysis, and prepared the training, validation, and test splits. His original files are in `BI_Sentiment_Project/data/` and `BI_Sentiment_Project/src/`, including `inspect_data.py` and `preprocess_data.py`.
 
-### Sanya — Application Developer and Dashboard Integration
+### Khayala (바발리 하얄라) — Machine Learning Engineer
 
-Sanya developed and integrated the Streamlit dashboard, connected the prepared data and saved model, presented the evaluation and business-analysis results, and prepared run instructions and system checks. The package includes `app.py`, `dashboard_core.py`, `charts.py`, `theme.py`, `.streamlit/config.toml`, `run_dashboard.bat`, `tests/`, `docs/TEST_REPORT.md`, and this README. The six implemented pages and test record are described in Section 6.
+Khayala developed the baseline and TF-IDF + Logistic Regression models, trained and compared configurations, selected the model settings and threshold using validation data, and documented the model and training procedure. Her original files are in `Model Training BI/`: `src/train_team_model.py`, the saved model and settings in `models/`, and the comparison, validation-search, confusion-matrix, and test-prediction files in `results/`.
 
-### Other team contributions
+### Baixuelin (백학림) — BI Analyst
 
-| Team member | Role | Contribution reflected in this package |
-|---|---|---|
-| Choi Matia (최마티아) | Data Engineer | Dataset inspection, cleaning, stratified split preparation, and data-quality checks; source and split files and scripts are included in `data/` and `src/`. |
-| Baixuelin (백학림) | BI Analyst | Model evaluation, category and text analysis, visualizations, business insights, and recommendations; the notebook, analysis script, `evaluation_output/`, and results section are included. |
+Baixuelin evaluated model performance, created confusion matrices and visualizations, analyzed customer satisfaction across product categories, and documented business insights, limitations, and recommendations. Her original files are in `Model Evaluation BI/`, including `model_evaluation_and_business_analysis.ipynb`, `evaluation_analysis.py`, `evaluation_results_section.md`, and the generated figures and tables.
+
+### Sanya (싼야) — Application Developer
+
+Sanya developed the interactive Streamlit dashboard, integrated the trained model, visualized customer satisfaction and business insights, tested the system, and prepared execution instructions and final project materials. Her dashboard files are in `Dashboard setup BI/`, including `app.py`, `dashboard_core.py`, `charts.py`, `theme.py`, `requirements.txt`, and `run_dashboard.bat`; the folder also contains the dashboard tests and test record.
 
 ## 8. Reproducibility
 
