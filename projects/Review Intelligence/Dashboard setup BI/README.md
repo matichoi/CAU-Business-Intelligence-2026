@@ -100,12 +100,6 @@ The business-analysis script uses the saved model and project outputs as configu
 - Text themes and model terms are exploratory associations, not proof of a cause.
 - Predictions are intended to prioritize human review, not replace it.
 
-## Team records
-
-- **Khayala — Machine Learning Engineer:** built the baseline and TF-IDF + Logistic Regression model, compared 32 configurations on validation data, selected the configuration and threshold, and documented model implementation and training. Deliverables are in `src/train_team_model.py`, `models/`, and `results/`.
-- **Sanya — Application Developer and Dashboard Integration:** developed and integrated the six-page Streamlit dashboard, connected the prepared data and trained model, presented evaluation and business findings, prepared run instructions, and recorded system checks. Deliverables include the app modules, `tests/`, `docs/TEST_REPORT.md`, and this README.
-- **Choi Matia — Data Engineer:** prepared and checked the cleaned stratified dataset and data preparation scripts in `data/` and `src/`.
-- **Baixuelin — BI Analyst:** analyzed model results, product categories, and review text; outputs are in `evaluation_analysis.py`, the notebook, `evaluation_output/`, and `docs/evaluation_results_section.md`.
 
 ## Dataset source
 
