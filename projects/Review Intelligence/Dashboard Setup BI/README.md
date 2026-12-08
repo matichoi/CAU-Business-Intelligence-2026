@@ -4,6 +4,25 @@ Customer Review Sentiment Analysis for Business Decision Support — Team Review
 
 This folder contains the complete project package: the Streamlit dashboard, source and split data, model training and analysis scripts, saved model, results, tests, and project documentation. The virtual environment is not included; create it using the steps below.
 
+## Live demo
+
+**Open the dashboard: https://review-intelligence-bi.streamlit.app**
+
+No download or installation is needed. If the app is asleep, click the wake-up button and wait a moment.
+
+**Application Developer:** Sanya (싼야, 20222987). Dashboard files: `app.py`, `dashboard_core.py`, `charts.py`, `theme.py`, `.streamlit/`. The data, model and evaluation files are included so the dashboard runs as one project.
+
+## Deploy your own copy
+
+Deploying directly from the class repository fails because the folder names contain spaces, so use a copy:
+
+1. On the class repository's main page, click **Code > Download ZIP** and extract it.
+2. Create a new **public** repository on your GitHub account.
+3. Open `projects/Review Intelligence/Dashboard Setup BI` and upload everything **inside** it, so `app.py` is on the new repository's main page. Check that `.streamlit/config.toml` was uploaded.
+4. Sign in at https://share.streamlit.io and click **Create app > Deploy a public app from GitHub**.
+5. Select your repository, branch `main`, main file path `app.py`.
+6. Under **Advanced settings**, choose **Python 3.13**, save, and click **Deploy**.
+
 ## Run the dashboard
 
 > **Why does it open at `localhost`?** `localhost` always means *your own computer*. Streamlit starts a small web server on the machine that runs it, so a link such as `http://localhost:8501` works only for the person who started it. It is not a website that others can open. To give teammates or reviewers a link, see **[Share the dashboard](#share-the-dashboard-so-others-can-open-it-without-installing-anything)** below.
@@ -51,17 +70,7 @@ The saved model was trained with Python 3.13.0 and the package versions recorded
 
 Pick one option.
 
-**A. Permanent public link with Streamlit Community Cloud (free; best for a course submission or portfolio)**
-
-1. Push this project to a GitHub repository (the whole folder, including `data/` and `models/`). The repository must be public, or you must give Streamlit access to it.
-2. Sign in at <https://share.streamlit.io> with GitHub and choose **Create app**.
-3. Select the repository and branch. For **Main file path**, enter the path to `app.py` inside the repository. If this project is in a sub-folder, include it, for example `main_projects/Review_Intelligence/Dashboard setup BI/app.py`; use your own repository's path.
-4. Under **Advanced settings**, choose **Python 3.13** (or 3.12), then click **Deploy**. Streamlit installs `requirements.txt` from the same folder as `app.py`; the first start takes a few minutes.
-5. Copy the address it gives you (it ends in `.streamlit.app`) and paste it into the line below and into the top of your GitHub repository description.
-
-> **Live demo:** _not published yet. After deploying, replace this line with your `https://….streamlit.app` address._
-
-The free tier may put an idle app to sleep; opening the link wakes it after a short wait.
+**A. Public link with Streamlit Community Cloud:** see [Live demo](#live-demo) and [Deploy your own copy](#deploy-your-own-copy) above.
 
 **B. Same Wi-Fi or lab network, no deployment**
 
