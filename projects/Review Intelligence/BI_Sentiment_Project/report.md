@@ -127,7 +127,7 @@ These are candidates for review, not confirmed product defects. Product 868 is a
 
 ## 6. Implemented dashboard
 
-The Streamlit application has six pages, as named in `app.py`:
+The dashboard is published on Streamlit Community Cloud: <https://review-intelligence-business-intelligence.streamlit.app/>. The Streamlit application has six pages, as named in `app.py`:
 
 1. **Dashboard** — project summary, review and recommendation indicators, charts, and review examples.
 2. **Reviews Analysis** — Division, Department, and Class analysis with counts, rates, rating distributions, and actual-versus-predicted comparisons.
@@ -140,7 +140,7 @@ The threshold control opens at 0.50 and includes access to the selected 0.29 thr
 
 ## 7. Team contributions
 
-The names and roles below follow the final project role sheet. The folder locations identify each member’s original contribution. The reproducible `Dashboard setup BI/` package also contains copies of team files needed to run the integrated dashboard; those copies do not change who created the original work.
+The names and roles below follow the final project role sheet. The folder locations identify each member’s original contribution. The reproducible `Dashboard Setup BI/` package also contains copies of team files needed to run the integrated dashboard; those copies do not change who created the original work.
 
 ### Choi Matia (최마티아) — Data Engineer
 
@@ -156,13 +156,15 @@ Baixuelin evaluated model performance, created confusion matrices and visualizat
 
 ### Sanya (싼야) — Application Developer
 
-Sanya developed the interactive Streamlit dashboard, integrated the trained model, visualized customer satisfaction and business insights, tested the system, and prepared execution instructions and final project materials. Her dashboard files are in `Dashboard setup BI/`, including `app.py`, `dashboard_core.py`, `charts.py`, `theme.py`, `requirements.txt`, and `run_dashboard.bat`; the folder also contains the dashboard tests and test record.
+Sanya developed the interactive Streamlit dashboard, integrated the trained model, visualized customer satisfaction and business insights, tested the system, and prepared execution instructions and final project materials. Her dashboard files are in `Dashboard Setup BI/`, including `app.py`, `dashboard_core.py`, `charts.py`, `theme.py`, `requirements.txt`, and `run_dashboard.bat`; the folder also contains the dashboard tests and test record.
 
 ## 8. Reproducibility
 
 The ZIP includes the raw dataset, prepared data splits, analysis and training scripts, saved model, results, dashboard source, tests, and dependency file. The virtual environment is not included; create a local one using the instructions in `README.md`. The scripts can regenerate the data splits, model outputs, and business-analysis outputs.
 
 The included automated test record reports 66/66 checks passed. The saved-model and retraining comparisons are documented in `docs/TEST_REPORT.md`. Floating-point probabilities may differ slightly across environments; reported metrics are rounded to three decimals, and the test record compares predictions at its stated precision. This report does not claim bit-for-bit identity across every software environment.
+
+The live demo is hosted from a separate copy of the `Dashboard Setup BI` folder, because the spaces in the class repository folder names caused the installation to fail. Later changes in the class repository do not reach the live demo until that copy is updated.
 
 ## 9. Limitations and responsible interpretation
 
