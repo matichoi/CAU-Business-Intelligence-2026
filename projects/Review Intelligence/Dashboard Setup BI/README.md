@@ -6,7 +6,7 @@ This folder contains the complete project package: the Streamlit dashboard, sour
 
 ## Live demo
 
-**Open the dashboard: https://review-intelligence-bi.streamlit.app**
+**Open the dashboard: https://review-intelligence-business-intelligence.streamlit.app/**
 
 No download or installation is needed. If the app is asleep, click the wake-up button and wait a moment.
 
